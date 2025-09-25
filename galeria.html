@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExpresArte - Galería</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="imagenes/logoexpresarte.png" alt="Logo ExpresArte">
+            </a>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="sobreelexpresionismo.html">Sobre el expresionismo</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="talleresyexperiencias.html">Talleres y experiencias</a></li>
+                <li><a href="comunidadcreativa.html">Comunidad creativa</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section style="padding-top: 200px; text-align: center;">
+            <h1>Galería</h1>
+            <p>Contenido de la página...</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-item">
+                <i class="fas fa-phone"></i>
+                <p>+52 999 123 4567</p>
+            </div>
+            <div class="footer-item social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+            <div class="footer-item">
+                <i class="fas fa-envelope"></i>
+                <p>contacto@expresarte.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 ExpresArte – Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script>
+        const navToggle = document.querySelector(".nav-toggle");
+        const navMenu = document.querySelector(".nav-menu");
+
+        navToggle.addEventListener("click", () => {
+            navMenu.classList.toggle("nav-menu_visible");
+
+            if (navMenu.classList.contains("nav-menu_visible")) {
+                navToggle.setAttribute("aria-label", "Cerrar menú");
+            } else {
+                navToggle.setAttribute("aria-label", "Abrir menú");
+            }
+        });
+    </script>
+</body>
+</html>
